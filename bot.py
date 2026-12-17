@@ -35,7 +35,7 @@ ALLOWED_USERNAMES = {
 BOT_MENTION_TAG = os.getenv("BOT_MENTION_TAG", "𝐕𝐄𝐄𝐑").strip().lstrip("@").lower()
 
 GC_THREAD_IDS = [
-    "1693837055520056",
+    "2519376868553323",
 ]
 
 # OpenAI Multi-Key Rotation (comma-separated in OPENAI_API_KEYS env or fallback to default key)
